@@ -35,7 +35,7 @@ We study whether the collision resistance of a cryptographic hash function depen
 - NIST FIPS 180-4, *Secure Hash Standard* (SHA-1, SHA-256): https://doi.org/10.6028/NIST.FIPS.180-4
 - NIST FIPS 202, *SHA-3 Standard*: https://doi.org/10.6028/NIST.FIPS.202
 - RFC 1321, *The MD5 Message-Digest Algorithm*: https://www.rfc-editor.org/rfc/rfc1321
-- SHAttered, first SHA-1 collision (Stevens et al., 2017): https://shattered.io
+- SHAttered, first SHA-1 collision (Stevens et al., 2017): paper https://eprint.iacr.org/2017/190, colliding PDFs https://marc-stevens.nl/research/shattered.io/ (the original shattered.io domain no longer hosts the research)
 - SHA-1 is a Shambles, chosen-prefix collision (Leurent and Peyrin, 2020): https://sha-mbles.github.io
 - Python `hashlib` documentation (used in Part 2): https://docs.python.org/3/library/hashlib.html
 
