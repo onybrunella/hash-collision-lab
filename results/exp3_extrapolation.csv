@@ -1,0 +1,5 @@
+function,hashes_per_second,generic_log2_work,generic_seconds,generic_human,attack_log2_work,attack_seconds,attack_human,speedup_log2,attack_note
+md5,1557938,64.33,1.484e+13,4.7 × 10^5 years,22.06,2.804e+00,2.8 s,42.3,"fastcoll, measured (mean of 10 runs)"
+sha1,1689189,80.33,8.970e+17,2.8 × 10^10 years,61.2,1.568e+12,5.0 × 10^4 years,19.1,"2^61.2 computations (Leurent and Peyrin, 2020), at the measured speed"
+sha256,1748508,128.33,2.439e+32,7.7 × 10^24 years,,,,,no attack better than the birthday bound
+sha3_256,1221202,128.33,3.492e+32,1.1 × 10^25 years,,,,,no attack better than the birthday bound
