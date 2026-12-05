@@ -7,7 +7,12 @@ Usage (from the root of the repository):
 import csv
 import os
 
-from birthday import HASH_FUNCTIONS, expected_attempts, find_collision
+
+#this line is to fix an error when we want to launch(run_all.py) the experiment from the root of the repository)
+if __package__:
+    from .birthday import HASH_FUNCTIONS, expected_attempts, find_collision
+else:
+    from birthday import HASH_FUNCTIONS, expected_attempts, find_collision
 
 SIZES=[16, 20, 24, 28, 32]        # numbers of bits kept
 NB_TRIALS=100                     # trials per (function, size)
