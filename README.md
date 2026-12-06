@@ -19,6 +19,23 @@ We study whether the collision resistance of a cryptographic hash function depen
 | `report/` | Report of Part 1 (PDF) |
 | `docs/literature-review/` | Search queries, screening of the 2,139 records (decision and criterion for each), list of the 12 primary studies |
 
+## Run the practical experiments
+
+From the repository root, with your Python virtual environment active, install the dependencies and run the experiments.
+
+```sh
+python -m pip install -r requirements.txt
+python run_all.py
+```
+
+`run_all.py` runs the truncated-hash and file comparison experiments, then runs pytest. The experiments write `results/exp1_birthday.csv` and `results/exp2_collisions.csv`.
+
+To run only the tests against the existing results and input files, use:
+
+```sh
+python -m pytest -rs
+```
+
 ## Main results (Part 1)
 
 | Function | Generic bound | Best known collision attack (full function) | Security gap |
