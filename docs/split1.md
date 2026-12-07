@@ -33,10 +33,7 @@ mkdir -p src tests results figures data
 ## 3. Run my code
 
 ```bash
-python src/birthday.py                          
-python src/run_exp1.py --bits 16 20 --trials 5      # quick test of the experiment
-python src/run_exp1.py --trials 100                 # full experiment (n = 16 to 32)
-python src/run_exp1.py --bits 36 40 --trials 30 --out results/exp1_birthday_large.csv
+python src/run_exp1.py          # full experiment, n = 16 to 32 bits, 100 trials
 ```
 
 ---
