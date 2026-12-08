@@ -15,3 +15,5 @@ venv/
 *.synctex.gz
 .venv/
 __pycache__/
+# Files created by run_all.py (Experiment 2)
+data/*_suffix*
